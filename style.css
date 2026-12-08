@@ -1,0 +1,23 @@
+:root{--tua:#0f3d3e;--teal:#127c71;--kuning:#f2b630;--latar:#eef5f3}
+body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--latar);color:#17302f}
+.navbar{background:var(--tua);border-bottom:4px solid var(--kuning);padding:14px 0}
+h1{font-weight:800;color:var(--tua);margin-bottom:20px}
+.card{border:0;border-radius:16px;box-shadow:0 6px 24px #0f3d3e14;padding:24px}
+.form-control,.form-select{border-radius:10px;padding:10px 14px;border-color:#cadedb}
+.form-control:focus,.form-select:focus{border-color:var(--teal);box-shadow:0 0 0 3px #127c7133}
+.btn-primary{--bs-btn-bg:var(--teal);--bs-btn-border-color:var(--teal);--bs-btn-hover-bg:var(--tua);--bs-btn-hover-border-color:var(--tua);--bs-btn-active-bg:var(--tua);border-radius:10px;font-weight:700;padding:9px 20px}
+.table-responsive{background:#fff;border-radius:16px;box-shadow:0 6px 24px #0f3d3e14}
+.table{margin:0}.table>:not(caption)>*>*{padding:14px 16px;vertical-align:top}
+.table th{background:#dcebe8;color:var(--tua)}
+.ringkas{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:24px}
+.ringkas div{background:#fff;border-radius:14px;padding:14px 18px;border-left:6px solid}
+.ringkas b{display:block;font-size:2rem;line-height:1.2}
+.ringkas .Baru{border-color:var(--kuning)}.ringkas .Diproses{border-color:#2f6fd6}.ringkas .Selesai{border-color:#25955a}
+.status{display:inline-block;border-radius:99px;padding:4px 12px;font-size:.82rem;font-weight:700}
+.status.Baru{background:#fff0c7;color:#795500}.status.Diproses{background:#dde9ff;color:#1c4a9c}.status.Selesai{background:#d9f3e4;color:#17663c}
+.masuk{display:grid;grid-template-columns:1fr 1fr;max-width:860px;margin:6vh auto;background:#fff;border-radius:24px;overflow:hidden;box-shadow:0 20px 60px #0f3d3e26}
+.masuk>*{padding:44px}
+.sambut{background:var(--tua);color:#fff}.sambut h2{font-weight:800}.sambut li{margin-top:12px}.sambut li::marker{color:var(--kuning);font-weight:800}
+@media(max-width:700px){.masuk{grid-template-columns:1fr}.masuk>*{padding:28px}.ringkas{gap:8px}.ringkas div{padding:10px}}
+.menu{display:flex;flex-wrap:wrap;gap:8px;padding-top:16px}
+@media print{.navbar,.menu,.cetak-sembunyi{display:none!important}body{background:#fff}.table-responsive{box-shadow:none;overflow:visible}}
